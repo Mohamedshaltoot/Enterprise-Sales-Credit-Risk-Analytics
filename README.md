@@ -33,15 +33,13 @@ This project delivers an end-to-end **Sales Performance & Credit Risk Intelligen
 ---
 ## 📸 Dashboard Screenshots
 
-### 1️- Demo Video
-https://github.com/user-attachments/assets/7b07f84b-83d7-4d76-9071-dbf8033103fc
-
-### 2- Executive Sales Overview
+### 1- Executive Sales Overview
 <img width="1242" height="715" alt="Q1 Overview" src="https://github.com/user-attachments/assets/3f881a52-50c1-441a-b019-8ccbc536db12" />
 
-### 3- Customer Performance & Credit Risk
+### 2- Customer Performance & Credit Risk
 <img width="1357" height="796" alt="Image" src="https://github.com/user-attachments/assets/b467461d-efbe-4afe-a00a-f4092ba89dec" />
-### 4- Salesperson Performance & Ranking
+
+### 3- Salesperson Performance & Ranking
 <img width="1223" height="687" alt="Q1 Salesperson" src="https://github.com/user-attachments/assets/c5c1385a-dcff-4788-a51e-98dbf4f6e754" />
 
 ---
