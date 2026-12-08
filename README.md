@@ -42,6 +42,9 @@ This project delivers an end-to-end **Sales Performance & Credit Risk Intelligen
 ### 3- Salesperson Performance & Ranking
 <img width="1223" height="687" alt="Q1 Salesperson" src="https://github.com/user-attachments/assets/c5c1385a-dcff-4788-a51e-98dbf4f6e754" />
 
+### 4- Sales Forecasting
+<img width="1226" height="687" alt="Q1 Forecasting" src="https://github.com/user-attachments/assets/f9698263-6716-44f0-a1b5-bea0b73b1db5" />
+
 ---
 
 ## 💡 Strategic Recommendations
