@@ -37,7 +37,7 @@ This project delivers an end-to-end **Sales Performance & Credit Risk Intelligen
 https://github.com/user-attachments/assets/7b07f84b-83d7-4d76-9071-dbf8033103fc
 
 ### 2- Executive Sales Overview
-<img width="1365" height="780" alt="Image" src="https://github.com/user-attachments/assets/b29a4bbb-bf53-4a4d-84f0-a56d86946335" />
+<img width="1222" height="717" alt="Q1 Customers" src="https://github.com/user-attachments/assets/5b4ddacc-5414-48a1-9fae-3509ab1abce5" />
 
 ### 3- Customer Performance & Credit Risk
 <img width="1357" height="796" alt="Image" src="https://github.com/user-attachments/assets/b467461d-efbe-4afe-a00a-f4092ba89dec" />
